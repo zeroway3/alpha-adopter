@@ -46,7 +46,7 @@ dependencies {
 	// 할당, arrayCopy/rawWrite 범위 미검증으로 인한 JVM 크래시)이 있고 1.1.10.9부터 패치됨.
 	// lz4-java와 같은 이유로 일반 constraints가 먹힌다.
 	constraints {
-		implementation("org.xerial.snappy:snappy-java:1.1.10.12")
+		implementation("org.xerial.snappy:snappy-java:1.1.10.13")
 	}
 
 	implementation("org.springframework.boot:spring-boot-starter-data-jpa")
